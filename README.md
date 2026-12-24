@@ -1,12 +1,5 @@
 # 🤖 AI SQL Analyst
 
-### Transform Natural Language into SQL Queries with Generative AI
-
-\<p align="center">   \<strong>Ask questions in simple English. Generate SQL. Understand your data.\</strong> \</p>
-
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3.10+-blue?logo=python](https://img.shields.io/badge/Python-3.10+-blue?logo=python)" />   \<img src="[https://img.shields.io/badge/Database-MySQL-orange?logo=mysql](https://img.shields.io/badge/Database-MySQL-orange?logo=mysql)" />   \<img src="[https://img.shields.io/badge/AI-Google%20Gemini-4285F4?logo=google](https://img.shields.io/badge/AI-Google%20Gemini-4285F4?logo=google)" />   \<img src="[https://img.shields.io/badge/Framework-Streamlit-red?logo=streamlit](https://img.shields.io/badge/Framework-Streamlit-red?logo=streamlit)" />   \<img src="[https://img.shields.io/badge/Status-Under%20Development-yellow](https://img.shields.io/badge/Status-Under%20Development-yellow)" /> \</p>
-
----
 
 ## 📌 1. Project Overview
 
