@@ -36,6 +36,14 @@ It provides:
 - SQL query validation.
 - MySQL database connectivity.
 
+<img width="1917" height="1007" alt="Screenshot 2026-12-24 224026" src="https://github.com/user-attachments/assets/8896a737-5e92-4efd-bcd5-409a0b66c5c1" />
+
+<img width="1897" height="987" alt="Screenshot 2026-12-24 224036" src="https://github.com/user-attachments/assets/7094f9d9-52c2-467f-a7bf-54a8f95ff983" />
+
+<img width="1898" height="978" alt="Screenshot 2026-12-24 224119" src="https://github.com/user-attachments/assets/d03865a2-0466-4f7b-a07b-955b3380d41d" />
+
+
+
 The project aims to create a more accessible and intelligent way to interact with structured data.
 
 ## ⭐ 3. Project Description – STAR Method
@@ -366,6 +374,11 @@ The project considers the following safeguards:
 - [ ] Add SQL optimization suggestions
 - [ ] Improve error handling
 - [ ] Complete testing and deployment
+
+<img width="1901" height="935" alt="Screenshot 2026-12-24 224139" src="https://github.com/user-attachments/assets/c7afd8af-51f2-4a7b-bbd6-7b11be7e1929" />
+
+<img width="1883" height="890" alt="Screenshot 2026-12-24 224221" src="https://github.com/user-attachments/assets/15ba3a8d-8de1-4652-8616-6c67b3bf1913" />
+
 
 ## 🎓 14. Learning Outcomes
 
