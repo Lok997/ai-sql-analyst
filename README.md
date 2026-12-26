@@ -418,8 +418,3 @@ If you find this project interesting, consider giving the repository a star ⭐.
 
 ---
 
-\<p align="center">
-&#x20; \<strong>Built with Python, MySQL & Generative AI.\</strong>
-&#x20; \<br>
-&#x20; Learning, Building and Improving 🚀
-\</p>
